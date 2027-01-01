@@ -62,68 +62,67 @@ export default function LoginPage() {
   };
 
   return (
-    <div className="relative flex min-h-screen flex-col bg-white text-slate-900">
-      {/* Top Hero Banner with seamless white fade */}
-      <div className="relative h-60 w-full overflow-hidden sm:h-72 lg:h-80">
+    <div className="relative flex min-h-dvh flex-col bg-white text-slate-900 sm:h-dvh sm:overflow-hidden">
+      {/* Compact Sunlit Office Hero Banner */}
+      <div className="relative h-[23vh] min-h-[135px] max-h-[210px] w-full shrink-0 overflow-hidden">
         <img
           src="/images/login-hero.jpg"
           alt="LessTaxi team collaborating in a bright modern workspace"
-          className="h-full w-full object-cover object-[center_32%]"
+          className="h-full w-full object-cover object-[center_30%]"
         />
-        {/* Subtle airy veil & smooth bottom fade into white */}
         <div
           aria-hidden="true"
           className="pointer-events-none absolute inset-0 bg-gradient-to-b from-white/5 via-white/15 to-white"
         />
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-white via-white/95 to-transparent"
+          className="pointer-events-none absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-white via-white/95 to-transparent"
         />
 
         {/* Brand Badge in top-left */}
-        <div className="absolute top-5 left-5 sm:top-6 sm:left-8">
-          <div className="inline-flex items-center gap-2.5 rounded-full border border-white/80 bg-white/85 px-3.5 py-1.5 shadow-sm backdrop-blur-md">
-            <span className="flex h-7 w-7 items-center justify-center rounded-full bg-slate-900 text-xs font-extrabold text-amber-400">
+        <div className="absolute top-4 left-4 sm:top-5 sm:left-7">
+          <div className="inline-flex items-center gap-2 rounded-full border border-white/80 bg-white/85 px-3 py-1 shadow-sm backdrop-blur-md">
+            <span className="flex h-6 w-6 items-center justify-center rounded-full bg-slate-900 text-[11px] font-extrabold text-amber-400">
               LT
             </span>
             <div className="leading-tight">
-              <p className="text-xs font-bold tracking-wider text-slate-900">LESSTAXI</p>
-              <p className="text-[10px] font-semibold text-amber-700">HR &amp; Attendance Portal</p>
+              <p className="text-[11px] font-bold tracking-wider text-slate-900">LESSTAXI</p>
+              <p className="text-[9px] font-semibold text-amber-700">HR &amp; Attendance Portal</p>
             </div>
           </div>
         </div>
       </div>
 
-      {/* Main Centered Content */}
-      <main className="relative z-10 -mt-10 flex flex-1 flex-col items-center px-4 pb-12 sm:-mt-12 sm:px-6">
+      {/* Centered No-Scroll Content Area */}
+      <main className="relative z-10 -mt-8 flex flex-1 flex-col items-center justify-center px-4 pb-4">
         {/* Centered Header */}
         <div className="max-w-md text-center">
-          <h1 className="text-3xl font-extrabold tracking-tight text-slate-950 sm:text-[2.15rem]">
+          <h1 className="text-2xl font-extrabold tracking-tight text-slate-950 sm:text-3xl">
             Welcome Back
           </h1>
-          <p className="mt-2.5 text-sm leading-relaxed text-slate-600">
+          <p className="mt-1 text-xs leading-relaxed text-slate-600 sm:text-sm">
             Sign in to access your LessTaxi HR &amp; Attendance dashboard and continue where you
             left off.
           </p>
         </div>
 
         {/* Frosted Soft-Blue Login Card */}
-        <div className="mt-7 w-full max-w-[440px] rounded-[26px] border border-[#dce4fb] bg-[#eff3fe] p-6 shadow-[0_20px_50px_-15px_rgba(15,23,42,0.12)] sm:p-8">
+        <div className="mt-4 w-full max-w-[430px] rounded-[24px] border border-[#dce4fb] bg-[#eff3fe] px-6 py-5 shadow-[0_18px_45px_-15px_rgba(15,23,42,0.12)] sm:px-7 sm:py-5">
           {error && (
             <div
               role="alert"
-              className="mb-5 rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-700"
+              className="mb-3 rounded-xl border border-red-200 bg-red-50 px-3.5 py-2 text-xs text-red-700"
             >
               {error}
             </div>
           )}
 
-          <form onSubmit={handleSubmit} className="space-y-4">
+          <form onSubmit={handleSubmit} className="space-y-3">
             {/* Email Address */}
             <div>
               <label
                 htmlFor="email"
-                className="mb-1.5 block text-xs font-semibold text-slate-700"
+                className="mb-1 block text-xs font-semibold text-slate-700"
               >
                 Email Address
               </label>
@@ -137,14 +136,14 @@ export default function LoginPage() {
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="name@lesstaxi.com"
-                  className="w-full rounded-xl border border-[#e0e6f8] bg-[#f7f9ff] py-3 pr-3.5 pl-10 text-sm text-slate-900 placeholder:text-slate-400 transition-all focus:border-[#1e3a8a] focus:bg-white focus:ring-2 focus:ring-[#1e3a8a]/15 focus:outline-none"
+                  className="w-full rounded-xl border border-[#e0e6f8] bg-[#f7f9ff] py-2.5 pr-3.5 pl-10 text-sm text-slate-900 placeholder:text-slate-400 transition-all focus:border-[#1e3a8a] focus:bg-white focus:ring-2 focus:ring-[#1e3a8a]/15 focus:outline-none"
                 />
               </div>
             </div>
 
             {/* Password */}
             <div>
-              <div className="mb-1.5 flex items-center justify-between">
+              <div className="mb-1 flex items-center justify-between">
                 <label htmlFor="password" className="text-xs font-semibold text-slate-700">
                   Password
                 </label>
@@ -166,7 +165,7 @@ export default function LoginPage() {
                   value={password}
                   onChange={(e) => setPassword(e.target.value)}
                   placeholder="Enter your password"
-                  className="w-full rounded-xl border border-[#e0e6f8] bg-[#f7f9ff] py-3 pr-11 pl-10 text-sm text-slate-900 placeholder:text-slate-400 transition-all focus:border-[#1e3a8a] focus:bg-white focus:ring-2 focus:ring-[#1e3a8a]/15 focus:outline-none"
+                  className="w-full rounded-xl border border-[#e0e6f8] bg-[#f7f9ff] py-2.5 pr-11 pl-10 text-sm text-slate-900 placeholder:text-slate-400 transition-all focus:border-[#1e3a8a] focus:bg-white focus:ring-2 focus:ring-[#1e3a8a]/15 focus:outline-none"
                 />
                 <button
                   type="button"
@@ -180,11 +179,11 @@ export default function LoginPage() {
             </div>
 
             {showForgotHelp && (
-              <div className="flex items-start gap-2 rounded-xl border border-amber-200 bg-amber-50/90 px-3.5 py-2.5 text-xs leading-relaxed text-amber-950">
+              <div className="flex items-start gap-2 rounded-xl border border-amber-200 bg-amber-50/90 px-3 py-2 text-[11px] leading-snug text-amber-950">
                 <Info className="mt-0.5 h-3.5 w-3.5 shrink-0 text-amber-700" />
                 <p>
                   Contact your LessTaxi Administrator to reset your password and receive a new
-                  one-time temporary password.
+                  temporary password.
                 </p>
               </div>
             )}
@@ -193,7 +192,7 @@ export default function LoginPage() {
             <button
               type="submit"
               disabled={submitting}
-              className="mt-2 flex w-full items-center justify-center gap-2 rounded-full bg-gradient-to-r from-[#062463] via-[#3c2d34] to-[#9a4400] px-5 py-3 text-sm font-semibold text-white shadow-md shadow-slate-900/15 transition-all hover:brightness-110 active:scale-[0.99] disabled:opacity-60"
+              className="mt-1 flex w-full items-center justify-center gap-2 rounded-full bg-gradient-to-r from-[#062463] via-[#3c2d34] to-[#9a4400] px-5 py-2.5 text-sm font-semibold text-white shadow-md shadow-slate-900/15 transition-all hover:brightness-110 active:scale-[0.99] disabled:opacity-60"
             >
               {submitting ? (
                 <>
@@ -210,7 +209,7 @@ export default function LoginPage() {
           </form>
 
           {/* Divider */}
-          <div className="my-6 flex items-center gap-3">
+          <div className="my-3.5 flex items-center gap-3">
             <div className="h-px flex-1 bg-[#d8e0f5]" />
             <span className="text-[10px] font-semibold tracking-widest text-slate-500 uppercase">
               Role-Based Access
@@ -218,40 +217,40 @@ export default function LoginPage() {
             <div className="h-px flex-1 bg-[#d8e0f5]" />
           </div>
 
-          {/* Two-column Portal Highlights matching the reference card footer */}
-          <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
-            <div className="flex items-start gap-2.5 rounded-xl border border-[#dce4fb] bg-white/90 px-3.5 py-2.5 shadow-2xs">
-              <Users className="mt-0.5 h-4 w-4 shrink-0 text-[#062463]" />
+          {/* Two-column Portal Highlights */}
+          <div className="grid grid-cols-2 gap-2">
+            <div className="flex items-start gap-2 rounded-xl border border-[#dce4fb] bg-white/90 px-3 py-2 shadow-2xs">
+              <Users className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#062463]" />
               <div className="min-w-0">
-                <p className="text-xs font-semibold text-slate-900">Admin Controls</p>
-                <p className="mt-0.5 text-[11px] leading-snug text-slate-500">
-                  Manage staff accounts &amp; monthly reports
+                <p className="text-[11px] font-semibold text-slate-900">Admin Controls</p>
+                <p className="text-[10px] leading-tight text-slate-500">
+                  Staff accounts &amp; reports
                 </p>
               </div>
             </div>
 
-            <div className="flex items-start gap-2.5 rounded-xl border border-[#dce4fb] bg-white/90 px-3.5 py-2.5 shadow-2xs">
-              <Clock className="mt-0.5 h-4 w-4 shrink-0 text-[#9a4400]" />
+            <div className="flex items-start gap-2 rounded-xl border border-[#dce4fb] bg-white/90 px-3 py-2 shadow-2xs">
+              <Clock className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#9a4400]" />
               <div className="min-w-0">
-                <p className="text-xs font-semibold text-slate-900">Accurate Attendance</p>
-                <p className="mt-0.5 text-[11px] leading-snug text-slate-500">
-                  Server-timed multi-session check-in
+                <p className="text-[11px] font-semibold text-slate-900">Attendance</p>
+                <p className="text-[10px] leading-tight text-slate-500">
+                  Server-timed check-in
                 </p>
               </div>
             </div>
           </div>
 
           {/* Security & First-Login Notice */}
-          <div className="mt-4 flex items-start gap-2 rounded-xl bg-white/60 px-3.5 py-2.5 text-[11px] leading-relaxed text-slate-600">
+          <div className="mt-2.5 flex items-start gap-2 rounded-xl bg-white/65 px-3 py-2 text-[10.5px] leading-snug text-slate-600">
             <ShieldCheck className="mt-0.5 h-3.5 w-3.5 shrink-0 text-amber-700" />
             <p>
-              Employee accounts are created exclusively by an administrator. First-time logins with
-              a temporary password must set a personal password before accessing the dashboard.
+              Accounts are created by an administrator. First-time logins must replace their
+              temporary password before accessing the dashboard.
             </p>
           </div>
         </div>
 
-        <p className="mt-8 text-xs text-slate-400">
+        <p className="mt-3 text-[11px] text-slate-400">
           &copy; {new Date().getFullYear()} LessTaxi Mini HR &amp; Attendance System
         </p>
       </main>
