@@ -62,7 +62,7 @@ export default function LoginPage() {
   };
 
   return (
-    <div className="relative flex min-h-dvh flex-col bg-white text-slate-900 sm:h-dvh sm:overflow-hidden">
+    <div className="relative flex min-h-dvh flex-col bg-[#FFFAF0] text-slate-900 sm:h-dvh sm:overflow-hidden">
       {/* Compact Sunlit Office Hero Banner */}
       <div className="relative h-[23vh] min-h-[135px] max-h-[210px] w-full shrink-0 overflow-hidden">
         <img
@@ -72,16 +72,16 @@ export default function LoginPage() {
         />
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-0 bg-gradient-to-b from-white/5 via-white/15 to-white"
+          className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#FFFAF0]/5 via-[#FFFAF0]/20 to-[#FFFAF0]"
         />
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-white via-white/95 to-transparent"
+          className="pointer-events-none absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-[#FFFAF0] via-[#FFFAF0]/95 to-transparent"
         />
 
         {/* Brand Badge in top-left */}
         <div className="absolute top-4 left-4 sm:top-5 sm:left-7">
-          <div className="inline-flex items-center gap-2 rounded-full border border-white/80 bg-white/85 px-3 py-1 shadow-sm backdrop-blur-md">
+          <div className="inline-flex items-center gap-2 rounded-full border border-[#efe4cf] bg-[#FFFAF0]/90 px-3 py-1 shadow-sm backdrop-blur-md">
             <span className="flex h-6 w-6 items-center justify-center rounded-full bg-slate-900 text-[11px] font-extrabold text-amber-400">
               LT
             </span>
@@ -106,8 +106,8 @@ export default function LoginPage() {
           </p>
         </div>
 
-        {/* Frosted Soft-Blue Login Card */}
-        <div className="mt-4 w-full max-w-[430px] rounded-[24px] border border-[#dce4fb] bg-[#eff3fe] px-6 py-5 shadow-[0_18px_45px_-15px_rgba(15,23,42,0.12)] sm:px-7 sm:py-5">
+        {/* Floral White Tinted Login Card */}
+        <div className="mt-4 w-full max-w-[430px] rounded-[24px] border border-[#ecdcc2] bg-[#faf2e3] px-6 py-5 shadow-[0_18px_45px_-15px_rgba(120,85,40,0.14)] sm:px-7 sm:py-5">
           {error && (
             <div
               role="alert"
@@ -136,7 +136,7 @@ export default function LoginPage() {
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="name@lesstaxi.com"
-                  className="w-full rounded-xl border border-[#e0e6f8] bg-[#f7f9ff] py-2.5 pr-3.5 pl-10 text-sm text-slate-900 placeholder:text-slate-400 transition-all focus:border-[#1e3a8a] focus:bg-white focus:ring-2 focus:ring-[#1e3a8a]/15 focus:outline-none"
+                  className="w-full rounded-xl border border-[#e7d8be] bg-[#FFFAF0] py-2.5 pr-3.5 pl-10 text-sm text-slate-900 placeholder:text-slate-400 transition-all focus:border-[#9a4400] focus:bg-white focus:ring-2 focus:ring-amber-600/15 focus:outline-none"
                 />
               </div>
             </div>
@@ -165,7 +165,7 @@ export default function LoginPage() {
                   value={password}
                   onChange={(e) => setPassword(e.target.value)}
                   placeholder="Enter your password"
-                  className="w-full rounded-xl border border-[#e0e6f8] bg-[#f7f9ff] py-2.5 pr-11 pl-10 text-sm text-slate-900 placeholder:text-slate-400 transition-all focus:border-[#1e3a8a] focus:bg-white focus:ring-2 focus:ring-[#1e3a8a]/15 focus:outline-none"
+                  className="w-full rounded-xl border border-[#e7d8be] bg-[#FFFAF0] py-2.5 pr-11 pl-10 text-sm text-slate-900 placeholder:text-slate-400 transition-all focus:border-[#9a4400] focus:bg-white focus:ring-2 focus:ring-amber-600/15 focus:outline-none"
                 />
                 <button
                   type="button"
@@ -210,16 +210,16 @@ export default function LoginPage() {
 
           {/* Divider */}
           <div className="my-3.5 flex items-center gap-3">
-            <div className="h-px flex-1 bg-[#d8e0f5]" />
+            <div className="h-px flex-1 bg-[#e5d5b8]" />
             <span className="text-[10px] font-semibold tracking-widest text-slate-500 uppercase">
               Role-Based Access
             </span>
-            <div className="h-px flex-1 bg-[#d8e0f5]" />
+            <div className="h-px flex-1 bg-[#e5d5b8]" />
           </div>
 
           {/* Two-column Portal Highlights */}
           <div className="grid grid-cols-2 gap-2">
-            <div className="flex items-start gap-2 rounded-xl border border-[#dce4fb] bg-white/90 px-3 py-2 shadow-2xs">
+            <div className="flex items-start gap-2 rounded-xl border border-[#e7d8be] bg-[#FFFAF0]/90 px-3 py-2 shadow-2xs">
               <Users className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#062463]" />
               <div className="min-w-0">
                 <p className="text-[11px] font-semibold text-slate-900">Admin Controls</p>
@@ -229,7 +229,7 @@ export default function LoginPage() {
               </div>
             </div>
 
-            <div className="flex items-start gap-2 rounded-xl border border-[#dce4fb] bg-white/90 px-3 py-2 shadow-2xs">
+            <div className="flex items-start gap-2 rounded-xl border border-[#e7d8be] bg-[#FFFAF0]/90 px-3 py-2 shadow-2xs">
               <Clock className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#9a4400]" />
               <div className="min-w-0">
                 <p className="text-[11px] font-semibold text-slate-900">Attendance</p>
@@ -241,7 +241,7 @@ export default function LoginPage() {
           </div>
 
           {/* Security & First-Login Notice */}
-          <div className="mt-2.5 flex items-start gap-2 rounded-xl bg-white/65 px-3 py-2 text-[10.5px] leading-snug text-slate-600">
+          <div className="mt-2.5 flex items-start gap-2 rounded-xl bg-[#FFFAF0]/75 px-3 py-2 text-[10.5px] leading-snug text-slate-600">
             <ShieldCheck className="mt-0.5 h-3.5 w-3.5 shrink-0 text-amber-700" />
             <p>
               Accounts are created by an administrator. First-time logins must replace their
