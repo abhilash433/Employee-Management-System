@@ -1,3 +1,4 @@
+import dns from 'dns';
 import mongoose from 'mongoose';
 import { env } from './env';
 
@@ -23,7 +24,24 @@ export async function connectDatabase(customUri?: string): Promise<string> {
     );
   }
 
-  await mongoose.connect(uri);
+  try {
+    await mongoose.connect(uri);
+  } catch (err) {
+    // Some local/ISP DNS resolvers refuse SRV lookups required by mongodb+srv:// URIs.
+    // Fall back to public DNS resolvers and retry once.
+    if (
+      uri.startsWith('mongodb+srv://') &&
+      err instanceof Error &&
+      'syscall' in err &&
+      (err as { syscall?: string }).syscall === 'querySrv'
+    ) {
+      dns.setServers(['8.8.8.8', '1.1.1.1']);
+      await mongoose.connect(uri);
+    } else {
+      throw err;
+    }
+  }
+
   return uri;
 }
 
