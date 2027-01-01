@@ -228,14 +228,13 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 ## Sample Test Credentials
 
-After running `npm run seed` (or `npm run dev:memory`), the following **test-only** accounts are available:
+After running `npm run seed` (or `npm run dev:memory`), the default **Admin** account is created:
 
 | Role | Email | Password | Notes |
 |---|---|---|---|
 | **Admin** | `admin@lesstaxi.com` | `Admin@123` | Full access to dashboard, employee CRUD, and monthly reports |
-| **Employee (Active)** | `nimali.perera@lesstaxi.com` | `Employee@123` | Has sample multi-session attendance history; ready to check in/out |
-| **Employee (First Login)** | `kasun.silva@lesstaxi.com` | `TempPass@123` | Demonstrates mandatory temporary password change on first login |
-| **Employee (Deactivated)** | `tharindu.j@lesstaxi.com` | `Employee@123` | Demonstrates deactivated account login block (`403`) |
+
+Employee accounts are created by the Admin from **Employees → Add Employee**, which generates a one-time temporary password that the employee must change on first login.
 
 ---
 
